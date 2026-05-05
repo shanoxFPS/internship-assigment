@@ -1,0 +1,19 @@
+# Python bytecode and cache directories
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local build and distribution folders
+.dist/
+dist/
+build/
+
+# Environment files
+.env
+
+# IDE settings
+.vscode/
